@@ -60,10 +60,10 @@
   <p><strong>TOOLS & OTHERS</strong></p>
   <img src="https://skillicons.dev/icons?i=git,github,gitlab,docker,kotlin,flutter,python,java&perline=10" alt="Tools" />
 </div>
-
+<!--
 <br>
 
-<details>
+<!-- <details>
   <summary><strong>➕ Additional skills / Otras tecnologías</strong></summary>
   <br>
   <ul>
@@ -72,7 +72,7 @@
     <li><strong>Languages:</strong> C/C++</li>
     <li><strong>Tools:</strong> Postman</li>
   </ul>
-</details>
+</details> -->
 
 ## `03` Featured Projects / Proyectos destacados
 
