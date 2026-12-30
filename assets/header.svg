@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 210" width="900" height="210" role="img" aria-label="Bernardo Roman - Desarrollador Web Full Stack">
+  <defs>
+    <pattern id="hairline-grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M 60 0 L 0 0 0 60" fill="none" stroke="#161B22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, ui-monospace, Menlo, monospace; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    .cursor { animation: blink 1.2s step-end infinite; }
+  </style>
+
+  <!-- Flat matte canvas blending cleanly with GitHub dark -->
+  <rect x="0" y="0" width="900" height="210" fill="#0D1117"/>
+
+  <!-- Subtle architectural grid confined to the right side -->
+  <rect x="500" y="0" width="400" height="210" fill="url(#hairline-grid)" opacity="0.7"/>
+
+  <!-- Top hairline rule -->
+  <line x1="0" y1="0.5" x2="900" y2="0.5" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Small left accent mark (solid, no gradient) -->
+  <rect x="0" y="42" width="3" height="126" fill="#2DD4BF"/>
+
+  <!-- Left column: crisp typographic identity -->
+  <text x="36" y="60" fill="#2DD4BF" font-size="11.5" letter-spacing="1.6" class="mono">00 — NARDO ROMAN</text>
+
+  <text x="36" y="108" fill="#F0F6FC" font-size="42" font-weight="700" letter-spacing="-0.6" class="sans">Bernardo Roman</text>
+
+  <text x="36" y="140" fill="#C9D1D9" font-size="16" font-weight="400" class="sans">Desarrollador Web Full Stack</text>
+
+  <text x="36" y="166" fill="#8B949E" font-size="12" class="mono">
+    Ingeniería en Ciencias de la Computación · BUAP
+    <tspan fill="#2DD4BF" class="cursor">_</tspan>
+  </text>
+
+  <!-- Clean vertical divider -->
+  <line x1="500" y1="42" x2="500" y2="168" stroke="#21262D" stroke-width="1"/>
+
+  <!-- Right column: borderless technical spec table -->
+  <text x="532" y="60" fill="#6E7681" font-size="10.5" letter-spacing="1.4" class="mono">ESPECIFICACIONES</text>
+
+  <g font-size="12.5" class="mono">
+    <text x="532" y="92" fill="#6E7681">stacks</text>
+    <text x="614" y="92" fill="#E6EDF3">MERN · MEAN · MEVN</text>
+
+    <text x="532" y="118" fill="#6E7681">arch</text>
+    <text x="614" y="118" fill="#E6EDF3">Desacoplada · REST APIs</text>
+
+    <text x="532" y="144" fill="#6E7681">infra</text>
+    <text x="614" y="144" fill="#E6EDF3">VPS · Docker · Linux</text>
+
+    <text x="532" y="170" fill="#6E7681">repo</text>
+    <text x="614" y="170" fill="#2DD4BF">github.com/NardoRoman</text>
+  </g>
+
+  <!-- Bottom hairline rule -->
+  <line x1="0" y1="209.5" x2="900" y2="209.5" stroke="#21262D" stroke-width="1"/>
+</svg>

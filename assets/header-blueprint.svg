@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="900" height="248" role="img" aria-label="Bernardo Roman - Blueprint Header">
+  <defs>
+    <pattern id="bp-grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M 30 0 L 0 0 0 30" fill="none" stroke="#152233" stroke-width="0.9"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'Cascadia Code', 'Fira Code', 'JetBrains Mono', Consolas, ui-monospace, Menlo, monospace; }
+    @keyframes dashMove {
+      to { stroke-dashoffset: -16; }
+    }
+    .flow { animation: dashMove 1.4s linear infinite; }
+  </style>
+
+  <!-- Deep blueprint navy canvas -->
+  <rect x="0" y="0" width="900" height="248" fill="#0B121D"/>
+  <rect x="0" y="0" width="900" height="248" fill="url(#bp-grid)"/>
+
+  <!-- Subtle architectural frame marks (corners only, not a heavy box) -->
+  <g stroke="#2DD4BF" stroke-width="1.5" opacity="0.75">
+    <path d="M 16 30 L 16 16 L 30 16" fill="none"/>
+    <path d="M 870 16 L 884 16 L 884 30" fill="none"/>
+    <path d="M 16 218 L 16 232 L 30 232" fill="none"/>
+    <path d="M 870 232 L 884 232 L 884 218" fill="none"/>
+  </g>
+
+  <!-- Top metadata strip -->
+  <text x="40" y="42" fill="#64748B" font-size="10.5" letter-spacing="1.4" class="mono">SYS / ARQ-WEB / REV.2027</text>
+  <text x="860" y="42" text-anchor="end" fill="#64748B" font-size="10.5" letter-spacing="1.2" class="mono">BUAP · MX</text>
+  <line x1="40" y1="52" x2="860" y2="52" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Left: identity -->
+  <text x="40" y="108" fill="#F8FAFC" font-size="42" font-weight="700" letter-spacing="-0.6" class="sans">Bernardo Roman</text>
+  <text x="40" y="138" fill="#2DD4BF" font-size="15.5" font-weight="500" class="sans">Desarrollador Web Full Stack</text>
+  <text x="40" y="168" fill="#94A3B8" font-size="12" class="mono">Ingeniería en Ciencias de la Computación</text>
+  <text x="40" y="190" fill="#64748B" font-size="11.5" class="mono">MERN · MEAN · MEVN · Arquitecturas desacopladas</text>
+
+  <!-- Bottom reference -->
+  <line x1="40" y1="208" x2="860" y2="208" stroke="#1E293B" stroke-width="1"/>
+  <text x="40" y="226" fill="#64748B" font-size="10.5" class="mono">github.com/NardoRoman</text>
+  <text x="860" y="226" text-anchor="end" fill="#2DD4BF" font-size="10.5" class="mono">DEPLOY: VPS · DOCKER · LINUX</text>
+
+  <!-- Right: minimal decoupled architecture schematic -->
+  <g>
+    <!-- Dashed VPS/Docker boundary -->
+    <rect x="498" y="72" width="362" height="118" rx="6" fill="#0F172A" fill-opacity="0.55" stroke="#334155" stroke-width="1" stroke-dasharray="4 4"/>
+    <text x="510" y="88" fill="#64748B" font-size="9.5" letter-spacing="1.2" class="mono">VPS · DOCKER NETWORK</text>
+
+    <!-- Node 1: Frontend -->
+    <rect x="514" y="106" width="94" height="58" rx="4" fill="#0B121D" stroke="#2DD4BF" stroke-width="1.2"/>
+    <text x="561" y="129" text-anchor="middle" fill="#F1F5F9" font-size="11" font-weight="600" class="mono">FRONTEND</text>
+    <text x="561" y="148" text-anchor="middle" fill="#94A3B8" font-size="9.5" class="mono">Vue·React·NG</text>
+
+    <!-- Connector 1 -->
+    <line x1="608" y1="135" x2="632" y2="135" stroke="#2DD4BF" stroke-width="1.2" stroke-dasharray="4 4" class="flow"/>
+    <circle cx="608" cy="135" r="2" fill="#2DD4BF"/>
+    <circle cx="632" cy="135" r="2" fill="#2DD4BF"/>
+
+    <!-- Node 2: API -->
+    <rect x="632" y="106" width="94" height="58" rx="4" fill="#0B121D" stroke="#38BDF8" stroke-width="1.2"/>
+    <text x="679" y="129" text-anchor="middle" fill="#F1F5F9" font-size="11" font-weight="600" class="mono">API REST</text>
+    <text x="679" y="148" text-anchor="middle" fill="#94A3B8" font-size="9.5" class="mono">Node·Express</text>
+
+    <!-- Connector 2 -->
+    <line x1="726" y1="135" x2="750" y2="135" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 4" class="flow"/>
+    <circle cx="726" cy="135" r="2" fill="#38BDF8"/>
+    <circle cx="750" cy="135" r="2" fill="#38BDF8"/>
+
+    <!-- Node 3: DB -->
+    <rect x="750" y="106" width="94" height="58" rx="4" fill="#0B121D" stroke="#818CF8" stroke-width="1.2"/>
+    <text x="797" y="129" text-anchor="middle" fill="#F1F5F9" font-size="11" font-weight="600" class="mono">DATABASE</text>
+    <text x="797" y="148" text-anchor="middle" fill="#94A3B8" font-size="9.5" class="mono">Mongo·MySQL</text>
+  </g>
+</svg>
